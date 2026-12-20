@@ -67,6 +67,8 @@ ghc-options:
   # - -ddump-deriv
   # - -ddump-splices
   - -fdefer-typed-holes
+  # - -fdistinct-constructor-tables
+  # - -finfo-table-map
   - -fplugin=Effectful.Plugin
   - -fprint-explicit-foralls
   - -fprint-explicit-kinds
